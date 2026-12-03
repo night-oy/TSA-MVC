@@ -7,6 +7,7 @@ Topology-Guided Soft Assignment for Multi-View Clustering (AAAI-27). Code and re
 Requires Python 3.10+ and a CUDA-capable NVIDIA GPU.
 
 ```bash
+python -m pip install --upgrade pip
 python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt
 ```
