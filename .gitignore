@@ -1,0 +1,7 @@
+data/*.mat
+!data/handwritten.mat
+!data/uci-digit.mat
+data/*.npz
+results/reproduced_main/
+__pycache__/
+*.py[cod]

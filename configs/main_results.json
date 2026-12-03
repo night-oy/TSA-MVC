@@ -1,0 +1,81 @@
+{
+  "seeds": [1, 7, 10, 20, 42, 50, 123, 777, 2025, 3407],
+  "datasets": {
+    "handwritten": {
+      "file_name": "handwritten.mat",
+      "profile": "handwritten",
+      "n_clusters": 10,
+      "n_samples": 2000,
+      "overrides": {"feature_dim": 64, "batch_size": 2000, "k_graph": 15}
+    },
+    "uci-digit": {
+      "file_name": "uci-digit.mat",
+      "profile": "handwritten",
+      "n_clusters": 10,
+      "n_samples": 2000,
+      "overrides": {
+        "feature_dim": 64,
+        "encoder_hidden": [256, 128],
+        "batch_size": 2000,
+        "k_graph": 20
+      }
+    },
+    "wiki_fea": {
+      "file_name": "Wiki_fea.mat",
+      "profile": "coil20",
+      "n_clusters": 10,
+      "n_samples": 2866,
+      "overrides": {
+        "feature_dim": 32,
+        "batch_size": 2000,
+        "k_graph": 15,
+        "tau2": 0.35,
+        "lambda2": 0.05,
+        "encoder_hidden": [256, 128]
+      }
+    },
+    "caltech101-20": {
+      "file_name": "Caltech101-20.mat",
+      "profile": "coil20",
+      "n_clusters": 20,
+      "n_samples": 2386,
+      "overrides": {
+        "feature_dim": 64,
+        "batch_size": 2000,
+        "k_graph": 19,
+        "lambda2": 0.03,
+        "alpha": 0.4,
+        "tau_c": 0.65,
+        "tau2": 0.5,
+        "encoder_hidden": [1024, 512]
+      }
+    },
+    "prokaryotic": {
+      "file_name": "prokaryotic.mat",
+      "profile": "coil20",
+      "n_clusters": 4,
+      "n_samples": 551,
+      "overrides": {
+        "feature_dim": 32,
+        "batch_size": 551,
+        "k_graph": 15,
+        "tau2": 0.3,
+        "encoder_hidden": [512, 128]
+      }
+    },
+    "coil20": {
+      "file_name": "COIL20.mat",
+      "profile": "coil20",
+      "n_clusters": 20,
+      "n_samples": 1440,
+      "overrides": {
+        "feature_dim": 80,
+        "batch_size": 1440,
+        "k_graph": 20,
+        "tau_c": 0.7,
+        "alpha": 0.4,
+        "encoder_hidden": [1024, 512]
+      }
+    }
+  }
+}
